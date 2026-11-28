@@ -2447,5 +2447,37 @@
     "hook": "Did you bump into someone, or are you about to?",
     "words": 19,
     "style": "cine"
+  },
+  {
+    "date": "2026-11-28",
+    "topic": "Historic vs Historical",
+    "title": "Historic vs Historical: The Hidden Difference",
+    "category": "500 — What's the Difference: Mix-Ups That Confuse Everyone",
+    "idea": "Historic vs Historical",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:148939",
+      "pixabay:186405",
+      "pixabay:90048",
+      "pixabay:197946",
+      "pixabay:141525",
+      "pixabay:302966",
+      "pixabay:128273",
+      "pixabay:2792",
+      "pixabay:1823",
+      "pixabay:31377",
+      "pixabay:201404",
+      "pixabay:359930",
+      "pixabay:276605"
+    ],
+    "mode": "quick",
+    "hook_style": "curiosity gap: tease the answer, then hold it back for a few seconds",
+    "grade": "faded_film",
+    "video_id": "v2sY-z4nijg",
+    "published": "2026-11-28T21:57:57.425998+00:00",
+    "secs": 25.3,
+    "hook": "You're saying 'historic' wrong. Or 'historical'?",
+    "words": 59,
+    "style": "cine"
   }
 ]
