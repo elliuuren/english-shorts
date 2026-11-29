@@ -2479,5 +2479,33 @@
     "hook": "You're saying 'historic' wrong. Or 'historical'?",
     "words": 59,
     "style": "cine"
+  },
+  {
+    "date": "2026-11-29",
+    "topic": "Will versus Shall for offers",
+    "title": "Will I or Shall I? Quick English Grammar Quiz",
+    "category": "500 — English Lesson: Tenses Explained Simply",
+    "idea": "When to use \"will\" vs \"shall\"",
+    "series": "500 — English Lesson",
+    "clips": [
+      "pixabay:132793",
+      "pixabay:216199",
+      "pixabay:11722",
+      "pixabay:236256",
+      "pixabay:4948",
+      "pixabay:190724",
+      "pixabay:85180",
+      "pixabay:133319",
+      "pixabay:142370"
+    ],
+    "mode": "challenge",
+    "hook_style": "a tiny list teaser ('two words that ...') that you actually deliver on",
+    "grade": "golden_hour",
+    "video_id": "uIjFmaqlVSY",
+    "published": "2026-11-29T03:34:59.646384+00:00",
+    "secs": 19.3,
+    "hook": "Will I help you? Or Shall I? One is wrong.",
+    "words": 66,
+    "style": "cine"
   }
 ]
