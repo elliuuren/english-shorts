@@ -2563,5 +2563,34 @@
     "hook": "Stop saying you wore a warm cot today!",
     "words": 53,
     "style": "cine"
+  },
+  {
+    "date": "2026-11-29",
+    "topic": "Discuss about preposition mistake",
+    "title": "Stop Saying \"Discuss About\"",
+    "category": "500 — English Lesson: Prepositions",
+    "idea": "Common preposition mistakes by Bangla speakers",
+    "series": "500 — English Lesson",
+    "clips": [
+      "pixabay:267503",
+      "pixabay:284560",
+      "pixabay:90449",
+      "pixabay:790",
+      "pixabay:133318",
+      "pixabay:91064",
+      "pixabay:85341",
+      "pixabay:241933",
+      "pixabay:84916",
+      "pixabay:364656"
+    ],
+    "mode": "sketch",
+    "hook_style": "a tiny list teaser ('two words that ...') that you actually deliver on",
+    "grade": "faded_film",
+    "video_id": "yajR8gFAZyI",
+    "published": "2026-11-29T21:24:19.318100+00:00",
+    "secs": 19.5,
+    "hook": "Two words that never belong together: discuss about.",
+    "words": 50,
+    "style": "cine"
   }
 ]
