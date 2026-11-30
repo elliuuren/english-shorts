@@ -2646,5 +2646,32 @@
     "hook": "Which is better? Speaking fast, or speaking clearly?",
     "words": 24,
     "style": "cine"
+  },
+  {
+    "date": "2026-11-30",
+    "topic": "Bit vs Beat difference",
+    "title": "Bit or Beat? Don't mix these up!",
+    "category": "500 — What's the Difference: Similar-Sounding Words",
+    "idea": "Bit vs Beat",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:29238",
+      "pixabay:305657",
+      "pixabay:283737",
+      "pixabay:1335",
+      "pixabay:143788",
+      "pixabay:32000",
+      "pixabay:65721",
+      "pixabay:51326"
+    ],
+    "mode": "swap",
+    "hook_style": "a real situation: 'Your boss says X. What do you reply?'",
+    "grade": "teal_orange",
+    "video_id": "8NnZ1rgn-7w",
+    "published": "2026-11-30T14:47:41.202525+00:00",
+    "secs": 22.6,
+    "hook": "Want a 'beat' longer? Or a 'bit'?",
+    "words": 64,
+    "style": "cine"
   }
 ]
