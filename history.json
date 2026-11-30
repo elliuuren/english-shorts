@@ -2621,5 +2621,30 @@
     "hook": "You don't need more vocabulary, you need better words.",
     "words": 60,
     "style": "cine"
+  },
+  {
+    "date": "2026-11-30",
+    "topic": "Clarity over speed in speaking",
+    "title": "Fast English vs Clear English",
+    "category": "500 — Speak English Faster: Confidence Building",
+    "idea": "Speaking slowly is still speaking well",
+    "series": "500 — Speak English Faster",
+    "clips": [
+      "pixabay:150111",
+      "pixabay:262326",
+      "pixabay:204326",
+      "pixabay:21223",
+      "pixabay:18390",
+      "pixabay:140897"
+    ],
+    "mode": "blink",
+    "hook_style": "quiz: 'Which one is correct?' and a beat before the answer",
+    "grade": "faded_film",
+    "video_id": "yObmKEZFuGA",
+    "published": "2026-11-30T12:00:00.173615+00:00",
+    "secs": 12.3,
+    "hook": "Which is better? Speaking fast, or speaking clearly?",
+    "words": 24,
+    "style": "cine"
   }
 ]
