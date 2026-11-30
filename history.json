@@ -2592,5 +2592,34 @@
     "hook": "Two words that never belong together: discuss about.",
     "words": 50,
     "style": "cine"
+  },
+  {
+    "date": "2026-11-30",
+    "topic": "very nervous to anxious",
+    "title": "Stop Saying Very Nervous",
+    "category": "100 — Say It Better: Format: \"very tired\" → \"exhausted\"",
+    "idea": "very nervous → anxious",
+    "series": "100 — Say It Better",
+    "clips": [
+      "pixabay:8735",
+      "pixabay:387918",
+      "pixabay:361188",
+      "pixabay:846",
+      "pixabay:15604",
+      "pixabay:329461",
+      "pixabay:22354",
+      "pixabay:3595",
+      "pixabay:8756",
+      "pixabay:59291"
+    ],
+    "mode": "explain",
+    "hook_style": "a bold contrarian line ('you don't need more vocabulary, you need this')",
+    "grade": "golden_hour",
+    "video_id": "709udC5M3Bg",
+    "published": "2026-11-30T03:10:18.635792+00:00",
+    "secs": 20.9,
+    "hook": "You don't need more vocabulary, you need better words.",
+    "words": 60,
+    "style": "cine"
   }
 ]
