@@ -2702,5 +2702,36 @@
     "hook": "Saying 'through the bridge' makes you sound like a beginner.",
     "words": 63,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-01",
+    "topic": "Describing a normal weekday",
+    "title": "Stop boring everyone with your daily routine",
+    "category": "500 — Speak English Faster: Talking About Your Day",
+    "idea": "Describing a normal weekday",
+    "series": "500 — Speak English Faster",
+    "clips": [
+      "pixabay:59535",
+      "pixabay:132143",
+      "pixabay:305550",
+      "pixabay:15629",
+      "pixabay:37417",
+      "pixabay:29413",
+      "pixabay:124291",
+      "pixabay:22451",
+      "pixabay:91261",
+      "pixabay:79636",
+      "pixabay:287386",
+      "pixabay:20168"
+    ],
+    "mode": "funny",
+    "hook_style": "a bold contrarian line ('you don't need more vocabulary, you need this')",
+    "grade": "teal_orange",
+    "video_id": "TBU5K2s1lgk",
+    "published": "2026-12-01T05:24:26.671996+00:00",
+    "secs": 25.4,
+    "hook": "You do not need more vocabulary to talk about your day, you need a pulse.",
+    "words": 79,
+    "style": "cine"
   }
 ]
