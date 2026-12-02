@@ -2733,5 +2733,32 @@
     "hook": "You do not need more vocabulary to talk about your day, you need a pulse.",
     "words": 79,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "lake vs river difference",
+    "title": "Lake vs River: What's the Real Difference?",
+    "category": "500 — What's the Difference: Places & Travel",
+    "idea": "Lake vs River",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:199856",
+      "pixabay:92843",
+      "pixabay:230029",
+      "pixabay:279622",
+      "pixabay:269891",
+      "pixabay:85517",
+      "pixabay:41300",
+      "pixabay:28421"
+    ],
+    "mode": "blink",
+    "hook_style": "a tiny list teaser ('two words that ...') that you actually deliver on",
+    "grade": "faded_film",
+    "video_id": "qdhGzE_bTNk",
+    "published": "2026-12-02T00:38:36.570366+00:00",
+    "secs": 11.1,
+    "hook": "Two words we mix up: lake and river.",
+    "words": 32,
+    "style": "cine"
   }
 ]
