@@ -2760,5 +2760,32 @@
     "hook": "Two words we mix up: lake and river.",
     "words": 32,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "Complimenting someone's work in small talk",
+    "title": "Stop saying good job at work",
+    "category": "500 — English Lesson: Small Talk Starters",
+    "idea": "Complimenting someone's work",
+    "series": "500 — English Lesson",
+    "clips": [
+      "pixabay:380602",
+      "pixabay:14409",
+      "pixabay:213423",
+      "pixabay:30450",
+      "pixabay:38057",
+      "pixabay:201528",
+      "pixabay:34",
+      "pixabay:12687"
+    ],
+    "mode": "challenge",
+    "hook_style": "'Stop saying X, say this instead'",
+    "grade": "teal_orange",
+    "video_id": "AztlLlTz5aY",
+    "published": "2026-12-02T06:01:53.234476+00:00",
+    "secs": 17.8,
+    "hook": "Stop saying good job when someone shows you their project.",
+    "words": 53,
+    "style": "cine"
   }
 ]
