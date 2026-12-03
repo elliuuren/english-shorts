@@ -2838,5 +2838,31 @@
     "hook": "You can run a marathon and still eat pizza every single day. That makes you fit, but not healthy.",
     "words": 37,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-03",
+    "topic": "UK vs US date formats",
+    "title": "Why British and American Dates Confuse Everyone",
+    "category": "100 — British vs American: Grammar Differences",
+    "idea": "Date format: 26/09/2026 (UK) vs 09/26/2026 (US)",
+    "series": "100 — British vs American",
+    "clips": [
+      "pixabay:213425",
+      "pixabay:223038",
+      "pixabay:373322",
+      "pixabay:28035",
+      "pixabay:45358",
+      "pixabay:66822",
+      "pixabay:368458"
+    ],
+    "mode": "sketch",
+    "hook_style": "a tiny list teaser ('two words that ...') that you actually deliver on",
+    "grade": "teal_orange",
+    "video_id": "bjrmOlxnpjc",
+    "published": "2026-12-03T22:06:02.490574+00:00",
+    "secs": 18.2,
+    "hook": "This small date error will ruin your meeting.",
+    "words": 53,
+    "style": "cine"
   }
 ]
