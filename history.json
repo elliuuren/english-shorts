@@ -2864,5 +2864,36 @@
     "hook": "This small date error will ruin your meeting.",
     "words": 53,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "Slang word extra meaning",
+    "title": "What Does 'Extra' Really Mean in English?",
+    "category": "500 — English Lesson: Slang & Informal English",
+    "idea": "\"Extra\" — meaning",
+    "series": "500 — English Lesson",
+    "clips": [
+      "pixabay:220133",
+      "pixabay:140193",
+      "pixabay:165071",
+      "pixabay:3158",
+      "pixabay:61621",
+      "pixabay:36472",
+      "pixabay:34855",
+      "pixabay:31806",
+      "pixabay:21941",
+      "pixabay:86746",
+      "pixabay:348057",
+      "pixabay:44576"
+    ],
+    "mode": "challenge",
+    "hook_style": "a real situation: 'Your boss says X. What do you reply?'",
+    "grade": "golden_hour",
+    "video_id": "QVVlqpqniZw",
+    "published": "2026-12-04T08:58:00.834188+00:00",
+    "secs": 21.3,
+    "hook": "If someone calls you 'extra', are they insulting you?",
+    "words": 57,
+    "style": "cine"
   }
 ]
