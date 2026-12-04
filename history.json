@@ -2952,5 +2952,34 @@
     "hook": "Saying motorway in New York reveals you.",
     "words": 60,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "Rubber vs Eraser UK US",
+    "title": "What if your British boss asks for a rubber?",
+    "category": "100 — British vs American: Vocabulary — Everyday Life",
+    "idea": "Rubber (UK, eraser) vs Eraser (US)",
+    "series": "100 — British vs American",
+    "clips": [
+      "pixabay:1407",
+      "pixabay:223032",
+      "pixabay:362806",
+      "pixabay:11414",
+      "pixabay:133319",
+      "pixabay:28834",
+      "pixabay:142370",
+      "pixabay:23332",
+      "pixabay:9151",
+      "pixabay:8389"
+    ],
+    "mode": "funny",
+    "hook_style": "a real situation: 'Your boss says X. What do you reply?'",
+    "grade": "golden_hour",
+    "video_id": "MK3XAmK4rEE",
+    "published": "2026-12-04T22:16:16.110795+00:00",
+    "secs": 18.1,
+    "hook": "Your boss in London asks you for a rubber.",
+    "words": 53,
+    "style": "cine"
   }
 ]
