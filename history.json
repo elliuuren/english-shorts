@@ -2924,5 +2924,33 @@
     "hook": "Stop saying 'rushed out of the door'.",
     "words": 60,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "Highway vs Motorway",
+    "title": "Highway or Motorway? Stop sounding like a beginner",
+    "category": "500 — What's the Difference: Places & Travel",
+    "idea": "Highway vs Motorway",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:190331",
+      "pixabay:86879",
+      "pixabay:1099",
+      "pixabay:190488",
+      "pixabay:131588",
+      "pixabay:266987",
+      "pixabay:85168",
+      "pixabay:146761",
+      "pixabay:197712"
+    ],
+    "mode": "swap",
+    "hook_style": "social stakes: 'this one word makes you sound like a beginner'",
+    "grade": "faded_film",
+    "video_id": "yQusahMiYJU",
+    "published": "2026-12-04T20:05:43.048526+00:00",
+    "secs": 20.3,
+    "hook": "Saying motorway in New York reveals you.",
+    "words": 60,
+    "style": "cine"
   }
 ]
