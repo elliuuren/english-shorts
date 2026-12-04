@@ -2895,5 +2895,34 @@
     "hook": "If someone calls you 'extra', are they insulting you?",
     "words": 57,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "Shadowing short story practice",
+    "title": "Speak English Faster with This Quick Shadowing Story",
+    "category": "500 — Speak English Faster: Shadowing Practice",
+    "idea": "Repeat after me: short story (beginner level)",
+    "series": "500 — Speak English Faster",
+    "clips": [
+      "pixabay:208314",
+      "pixabay:163869",
+      "pixabay:201424",
+      "pixabay:219918",
+      "pixabay:4854",
+      "pixabay:238826",
+      "pixabay:26369",
+      "pixabay:73518",
+      "pixabay:6457",
+      "pixabay:63973"
+    ],
+    "mode": "sketch",
+    "hook_style": "quiz: 'Which one is correct?' and a beat before the answer",
+    "grade": "moody_green",
+    "video_id": "RB06dBZw_qI",
+    "published": "2026-12-04T11:26:17.178508+00:00",
+    "secs": 18.6,
+    "hook": "Stop saying 'rushed out of the door'.",
+    "words": 60,
+    "style": "cine"
   }
 ]
