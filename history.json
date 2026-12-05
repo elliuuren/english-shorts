@@ -3009,5 +3009,31 @@
     "hook": "Saying 'make a risk' will instantly embarrass you at work.",
     "words": 58,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-05",
+    "topic": "Stove vs Oven difference",
+    "title": "Stove or Oven? Don't Mix Them Up!",
+    "category": "500 — What's the Difference: Household & Daily Life",
+    "idea": "Stove vs Oven",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:278750",
+      "pixabay:53127",
+      "pixabay:217105",
+      "pixabay:128186",
+      "pixabay:116306",
+      "pixabay:6455",
+      "pixabay:23955"
+    ],
+    "mode": "quick",
+    "hook_style": "social stakes: 'this one word makes you sound like a beginner'",
+    "grade": "golden_hour",
+    "video_id": "FyEQhbP2jbU",
+    "published": "2026-12-05T11:21:46.159312+00:00",
+    "secs": 11.9,
+    "hook": "This kitchen word makes you sound like a beginner.",
+    "words": 38,
+    "style": "cine"
   }
 ]
