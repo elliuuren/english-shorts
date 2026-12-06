@@ -3149,5 +3149,33 @@
     "hook": "Polite and respectful do NOT mean the same thing.",
     "words": 50,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "Truck vs lorry",
+    "title": "Truck or Lorry? US vs UK English",
+    "category": "500 — English Lesson: American vs British English",
+    "idea": "\"Truck\" vs \"lorry\"",
+    "series": "500 — English Lesson",
+    "clips": [
+      "pixabay:62133",
+      "pixabay:33194",
+      "pixabay:83375",
+      "pixabay:248729",
+      "pixabay:205449",
+      "pixabay:123613",
+      "pixabay:173683",
+      "pixabay:336253",
+      "pixabay:38059"
+    ],
+    "mode": "sketch",
+    "hook_style": "curiosity gap: tease the answer, then hold it back for a few seconds",
+    "grade": "faded_film",
+    "video_id": "x-bnqHhXUB4",
+    "published": "2026-12-06T22:06:07.109608+00:00",
+    "secs": 17.7,
+    "hook": "One word completely changes between London and New York.",
+    "words": 57,
+    "style": "cine"
   }
 ]
