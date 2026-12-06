@@ -3121,5 +3121,33 @@
     "hook": "Never tell your boss a design is very ugly!",
     "words": 54,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "Polite vs Respectful difference",
+    "title": "Polite vs Respectful: Don't Confuse Them",
+    "category": "500 — What's the Difference: Personality Traits",
+    "idea": "Polite vs Respectful",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:129904",
+      "pixabay:201308",
+      "pixabay:261413",
+      "pixabay:33777",
+      "pixabay:4947",
+      "pixabay:187422",
+      "pixabay:348908",
+      "pixabay:48898",
+      "pixabay:362773"
+    ],
+    "mode": "swap",
+    "hook_style": "a tiny list teaser ('two words that ...') that you actually deliver on",
+    "grade": "steel_blue",
+    "video_id": "3ifTp7U3vsU",
+    "published": "2026-12-06T10:45:47.955772+00:00",
+    "secs": 20.9,
+    "hook": "Polite and respectful do NOT mean the same thing.",
+    "words": 50,
+    "style": "cine"
   }
 ]
