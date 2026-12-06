@@ -3092,5 +3092,34 @@
     "hook": "Your teacher never told you this about the word serendipity.",
     "words": 57,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "Say it better very ugly to hideous",
+    "title": "Upgrade Very Ugly in English",
+    "category": "100 — Say It Better: Format: \"very tired\" → \"exhausted\"",
+    "idea": "very ugly → hideous",
+    "series": "100 — Say It Better",
+    "clips": [
+      "pixabay:90048",
+      "pixabay:208119",
+      "pixabay:287635",
+      "pixabay:172491",
+      "pixabay:38060",
+      "pixabay:144680",
+      "pixabay:17902",
+      "pixabay:30224",
+      "pixabay:151744",
+      "pixabay:20466"
+    ],
+    "mode": "challenge",
+    "hook_style": "a real situation: 'Your boss says X. What do you reply?'",
+    "grade": "teal_orange",
+    "video_id": "LpgV-C0twQs",
+    "published": "2026-12-06T10:02:20.434400+00:00",
+    "secs": 18.3,
+    "hook": "Never tell your boss a design is very ugly!",
+    "words": 54,
+    "style": "cine"
   }
 ]
