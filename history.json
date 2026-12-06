@@ -3063,5 +3063,34 @@
     "hook": "One tiny word explains what makes you proud.",
     "words": 55,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "Viewer challenge use word in sentence",
+    "title": "Your teacher never told you this English challenge",
+    "category": "500 — English Lesson: Quick Quizzes / Challenges",
+    "idea": "\"Viewer challenge: use this word in a sentence\"",
+    "series": "500 — English Lesson",
+    "clips": [
+      "pixabay:280125",
+      "pixabay:10897",
+      "pixabay:40321",
+      "pixabay:280486",
+      "pixabay:22354",
+      "pixabay:15604",
+      "pixabay:219566",
+      "pixabay:150875",
+      "pixabay:11066",
+      "pixabay:45318"
+    ],
+    "mode": "funny",
+    "hook_style": "challenge a belief ('your teacher never told you this about ...')",
+    "grade": "golden_hour",
+    "video_id": "RfWGCfaIOs8",
+    "published": "2026-12-06T01:25:11.939722+00:00",
+    "secs": 18.3,
+    "hook": "Your teacher never told you this about the word serendipity.",
+    "words": 57,
+    "style": "cine"
   }
 ]
