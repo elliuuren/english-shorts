@@ -3177,5 +3177,34 @@
     "hook": "One word completely changes between London and New York.",
     "words": 57,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-07",
+    "topic": "Postman vs Mail carrier vocabulary",
+    "title": "Postman or Mail Carrier? UK vs US English",
+    "category": "100 — British vs American: Vocabulary — Everyday Life",
+    "idea": "Postman (UK) vs Mail carrier (US)",
+    "series": "100 — British vs American",
+    "clips": [
+      "pixabay:283737",
+      "pixabay:189271",
+      "pixabay:232408",
+      "pixabay:214888",
+      "pixabay:236256",
+      "pixabay:181116",
+      "pixabay:216527",
+      "pixabay:30576",
+      "pixabay:267",
+      "pixabay:123536"
+    ],
+    "mode": "funny",
+    "hook_style": "a real situation: 'Your boss says X. What do you reply?'",
+    "grade": "teal_orange",
+    "video_id": "rpqpCVbMBXs",
+    "published": "2026-12-07T00:49:09.872211+00:00",
+    "secs": 20.5,
+    "hook": "Your boss asks why you are late. You blame the postman.",
+    "words": 62,
+    "style": "cine"
   }
 ]
