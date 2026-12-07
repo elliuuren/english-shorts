@@ -3234,5 +3234,33 @@
     "hook": "Stop saying I am sick to the medical receptionist.",
     "words": 56,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-07",
+    "topic": "Post vs Story social media",
+    "title": "Post vs Story on Social Media",
+    "category": "500 — What's the Difference: Technology & Social Media",
+    "idea": "Post vs Story (social media)",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:141865",
+      "pixabay:270940",
+      "pixabay:232938",
+      "pixabay:122",
+      "pixabay:2820",
+      "pixabay:169443",
+      "pixabay:2148",
+      "pixabay:126804",
+      "pixabay:27230"
+    ],
+    "mode": "funny",
+    "hook_style": "curiosity gap: tease the answer, then hold it back for a few seconds",
+    "grade": "teal_orange",
+    "video_id": "0uattssirys",
+    "published": "2026-12-07T11:53:51.412035+00:00",
+    "secs": 17.4,
+    "hook": "Post or story? You're ruining your profile.",
+    "words": 59,
+    "style": "cine"
   }
 ]
