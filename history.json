@@ -3262,5 +3262,31 @@
     "hook": "Post or story? You're ruining your profile.",
     "words": 59,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-07",
+    "topic": "flatmate vs roommate vocabulary",
+    "title": "Stop saying roommate if you live in London",
+    "category": "100 — British vs American: Vocabulary — Home & Buildings",
+    "idea": "Flatmate (UK) vs Roommate (US)",
+    "series": "100 — British vs American",
+    "clips": [
+      "pixabay:120586",
+      "pixabay:218501",
+      "pixabay:8735",
+      "pixabay:846",
+      "pixabay:269527",
+      "pixabay:51326",
+      "pixabay:185092"
+    ],
+    "mode": "quick",
+    "hook_style": "'Stop saying X, say this instead'",
+    "grade": "faded_film",
+    "video_id": "O0yNVFD0T_M",
+    "published": "2026-12-07T23:30:13.223134+00:00",
+    "secs": 12.9,
+    "hook": "Are you saying roommate in London?",
+    "words": 40,
+    "style": "cine"
   }
 ]
