@@ -3206,5 +3206,33 @@
     "hook": "Your boss asks why you are late. You blame the postman.",
     "words": 62,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-07",
+    "topic": "Roleplay at the doctor office",
+    "title": "Stop saying I am sick at the doctor's office",
+    "category": "500 — Speak English Faster: Roleplay Scenarios for Practice",
+    "idea": "Roleplay: at the doctor's office",
+    "series": "500 — Speak English Faster",
+    "clips": [
+      "pixabay:310806",
+      "pixabay:204969",
+      "pixabay:361188",
+      "pixabay:21936",
+      "pixabay:152183",
+      "pixabay:286278",
+      "pixabay:11722",
+      "pixabay:22349",
+      "pixabay:49340"
+    ],
+    "mode": "swap",
+    "hook_style": "social stakes: 'this one word makes you sound like a beginner'",
+    "grade": "faded_film",
+    "video_id": "a1uwOIEQgpA",
+    "published": "2026-12-07T09:28:52.506791+00:00",
+    "secs": 17.9,
+    "hook": "Stop saying I am sick to the medical receptionist.",
+    "words": 56,
+    "style": "cine"
   }
 ]
