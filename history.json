@@ -3288,5 +3288,29 @@
     "hook": "Are you saying roommate in London?",
     "words": 40,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-08",
+    "topic": "very tired to exhausted upgrade",
+    "title": "Upgrade very tired to exhausted",
+    "category": "100 — Say It Better: Format: \"very tired\" → \"exhausted\"",
+    "idea": "very slow → sluggish",
+    "series": "100 — Say It Better",
+    "clips": [
+      "pixabay:251263",
+      "pixabay:327388",
+      "pixabay:248156",
+      "pixabay:85521",
+      "pixabay:85516"
+    ],
+    "mode": "blink",
+    "hook_style": "a tiny list teaser ('two words that ...') that you actually deliver on",
+    "grade": "teal_orange",
+    "video_id": "yaM-bpaSPYY",
+    "published": "2026-12-08T03:39:35.705888+00:00",
+    "secs": 5.4,
+    "hook": "Two words that beat very tired.",
+    "words": 14,
+    "style": "cine"
   }
 ]
