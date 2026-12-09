@@ -3418,5 +3418,31 @@
     "hook": "Are you tired from work, or tired of it?",
     "words": 58,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-09",
+    "topic": "Council house UK vs Public housing US",
+    "title": "British vs American Home Vocabulary",
+    "category": "100 — British vs American: Vocabulary — Home & Buildings",
+    "idea": "Council house (UK) vs Public/Social housing (US)",
+    "series": "100 — British vs American",
+    "clips": [
+      "pixabay:238465",
+      "pixabay:146761",
+      "pixabay:20439",
+      "pixabay:263203",
+      "pixabay:130028",
+      "pixabay:21118",
+      "pixabay:33237"
+    ],
+    "mode": "quick",
+    "hook_style": "a bold contrarian line ('you don't need more vocabulary, you need this')",
+    "grade": "teal_orange",
+    "video_id": "Lo8jK--txrA",
+    "published": "2026-12-09T21:58:02.903174+00:00",
+    "secs": 14.4,
+    "hook": "You don't need more vocabulary, you need the right side of the Atlantic.",
+    "words": 39,
+    "style": "cine"
   }
 ]
