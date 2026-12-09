@@ -3363,5 +3363,33 @@
     "hook": "Stop saying you hold a promise in English.",
     "words": 37,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-09",
+    "topic": "Formal vs casual clothes difference",
+    "title": "Formal vs Casual Clothes Explained Simply",
+    "category": "500 — What's the Difference: Clothes & Appearance",
+    "idea": "Formal vs Casual (clothes)",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:376426",
+      "pixabay:9734",
+      "pixabay:7102",
+      "pixabay:276047",
+      "pixabay:15810",
+      "pixabay:28838",
+      "pixabay:28839",
+      "pixabay:38057",
+      "pixabay:36656"
+    ],
+    "mode": "swap",
+    "hook_style": "a tiny list teaser ('two words that ...') that you actually deliver on",
+    "grade": "faded_film",
+    "video_id": "GFAekJ-J4NA",
+    "published": "2026-12-09T06:26:40.267223+00:00",
+    "secs": 18.2,
+    "hook": "Mixing formal and casual will ruin your interview.",
+    "words": 46,
+    "style": "cine"
   }
 ]
