@@ -3497,5 +3497,30 @@
     "hook": "Stop saying the most best!",
     "words": 32,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-11",
+    "topic": "Say that again vs repeat again",
+    "title": "Repeat again or say that again?",
+    "category": "500 — Speak English Faster: Listening & Speaking Together",
+    "idea": "Watch my mouth — pronunciation practice",
+    "series": "500 — Speak English Faster",
+    "clips": [
+      "pixabay:321986",
+      "pixabay:199958",
+      "pixabay:12779",
+      "pixabay:199127",
+      "pixabay:22354",
+      "pixabay:32630"
+    ],
+    "mode": "blink",
+    "hook_style": "quiz: 'Which one is correct?' and a beat before the answer",
+    "grade": "teal_orange",
+    "video_id": "2M__np0C5FM",
+    "published": "2026-12-11T18:39:57.724819+00:00",
+    "secs": 8.2,
+    "hook": "Which one is correct when you miss a word?",
+    "words": 25,
+    "style": "cine"
   }
 ]
