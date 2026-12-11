@@ -3472,5 +3472,30 @@
     "hook": "Your teacher never told you this about queues.",
     "words": 60,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-11",
+    "topic": "Wrong use of the most best",
+    "title": "Stop saying the most best in English",
+    "category": "500 — English Lesson: Common Grammar Mistakes",
+    "idea": "Wrong use of \"the most best\"",
+    "series": "500 — English Lesson",
+    "clips": [
+      "pixabay:234450",
+      "pixabay:184808",
+      "pixabay:8756",
+      "pixabay:91545",
+      "pixabay:215533",
+      "pixabay:32641"
+    ],
+    "mode": "quick",
+    "hook_style": "social stakes: 'this one word makes you sound like a beginner'",
+    "grade": "faded_film",
+    "video_id": "eBziNXLfrNQ",
+    "published": "2026-12-11T04:00:37.183381+00:00",
+    "secs": 11.2,
+    "hook": "Stop saying the most best!",
+    "words": 32,
+    "style": "cine"
   }
 ]
