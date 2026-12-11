@@ -3522,5 +3522,33 @@
     "hook": "Which one is correct when you miss a word?",
     "words": 25,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-11",
+    "topic": "Cap vs Lie slang",
+    "title": "What Does Cap Actually Mean?",
+    "category": "500 — What's the Difference: Slang & Casual English",
+    "idea": "Cap vs Lie",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:133897",
+      "pixabay:284561",
+      "pixabay:190331",
+      "pixabay:82042",
+      "pixabay:28236",
+      "pixabay:1335",
+      "pixabay:27444",
+      "pixabay:17902",
+      "pixabay:146626"
+    ],
+    "mode": "funny",
+    "hook_style": "a direct question the viewer cannot help answering in their head",
+    "grade": "faded_film",
+    "video_id": "ft9G5E2F-OE",
+    "published": "2026-12-11T21:38:12.785316+00:00",
+    "secs": 15.3,
+    "hook": "Your friend called your story cap. Should you be mad?",
+    "words": 52,
+    "style": "cine"
   }
 ]
