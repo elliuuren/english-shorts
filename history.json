@@ -3607,5 +3607,33 @@
     "hook": "Stop saying before sleep if you want natural English.",
     "words": 62,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-13",
+    "topic": "very beautiful to gorgeous",
+    "title": "A Better Word Than 'Very Beautiful'",
+    "category": "100 — Say It Better: Format: \"very tired\" → \"exhausted\"",
+    "idea": "very beautiful → gorgeous",
+    "series": "100 — Say It Better",
+    "clips": [
+      "pixabay:177223",
+      "pixabay:320163",
+      "pixabay:298040",
+      "pixabay:86808",
+      "pixabay:199788",
+      "pixabay:209004",
+      "pixabay:48887",
+      "pixabay:38802",
+      "pixabay:51212"
+    ],
+    "mode": "sketch",
+    "hook_style": "challenge a belief ('your teacher never told you this about ...')",
+    "grade": "faded_film",
+    "video_id": "c4WYwD74xy4",
+    "published": "2026-12-13T03:28:55.609129+00:00",
+    "secs": 16.8,
+    "hook": "Stop saying 'very beautiful', it sounds completely robotic.",
+    "words": 45,
+    "style": "cine"
   }
 ]
