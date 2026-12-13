@@ -3635,5 +3635,37 @@
     "hook": "Stop saying 'very beautiful', it sounds completely robotic.",
     "words": 45,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-13",
+    "topic": "Economic vs Economical difference",
+    "title": "Economic vs Economical: Never Mix Them Up",
+    "category": "500 — What's the Difference: Mix-Ups That Confuse Everyone",
+    "idea": "Economic vs Economical",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:282439",
+      "pixabay:138588",
+      "pixabay:212057",
+      "pixabay:254787",
+      "pixabay:231280",
+      "pixabay:215252",
+      "pixabay:226505",
+      "pixabay:3697",
+      "pixabay:65390",
+      "pixabay:91679",
+      "pixabay:24122",
+      "pixabay:99223",
+      "pixabay:218014"
+    ],
+    "mode": "swap",
+    "hook_style": "a tiny list teaser ('two words that ...') that you actually deliver on",
+    "grade": "golden_hour",
+    "video_id": "dAQxn5EpMlE",
+    "published": "2026-12-13T16:37:58.792249+00:00",
+    "secs": 23.5,
+    "hook": "You're probably using economic and economical wrong.",
+    "words": 56,
+    "style": "cine"
   }
 ]
