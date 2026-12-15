@@ -3723,5 +3723,33 @@
     "hook": "You don't need more vocabulary, you need to stop making plans with will.",
     "words": 74,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "Mentor vs Teacher difference",
+    "title": "Mentor vs Teacher: What's the Real Difference?",
+    "category": "500 — What's the Difference: People & Relationships",
+    "idea": "Mentor vs Teacher",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:29238",
+      "pixabay:158384",
+      "pixabay:219031",
+      "pixabay:54117",
+      "pixabay:107242",
+      "pixabay:846",
+      "pixabay:241939",
+      "pixabay:4947",
+      "pixabay:172545"
+    ],
+    "mode": "explain",
+    "hook_style": "a tiny list teaser ('two words that ...') that you actually deliver on",
+    "grade": "midnight",
+    "video_id": "PmN0U3xSCyc",
+    "published": "2026-12-15T05:49:51.923556+00:00",
+    "secs": 23.6,
+    "hook": "Teacher or mentor? You are probably using both wrong.",
+    "words": 64,
+    "style": "cine"
   }
 ]
