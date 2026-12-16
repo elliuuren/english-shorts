@@ -3833,5 +3833,32 @@
     "hook": "Is the ocean really just 'very salty'?",
     "words": 25,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-16",
+    "topic": "Was vs Were tense confusions",
+    "title": "Was or Were? Stop mixing them up",
+    "category": "500 — What's the Difference: Tense Confusions",
+    "idea": "Was vs Were",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:189813",
+      "pixabay:79627",
+      "pixabay:28690",
+      "pixabay:141280",
+      "pixabay:223839",
+      "pixabay:46989",
+      "pixabay:188912",
+      "pixabay:382391"
+    ],
+    "mode": "sketch",
+    "hook_style": "a tiny list teaser ('two words that ...') that you actually deliver on",
+    "grade": "teal_orange",
+    "video_id": "FHDvW9tTeBE",
+    "published": "2026-12-16T13:52:10.579975+00:00",
+    "secs": 20.3,
+    "hook": "Two words that ruin your grammar every single time. Was, and were.",
+    "words": 61,
+    "style": "cine"
   }
 ]
