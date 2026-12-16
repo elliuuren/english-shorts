@@ -3779,5 +3779,32 @@
     "hook": "Your boss says, 'I deleted it.' What do you ask?",
     "words": 49,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-16",
+    "topic": "Asking about luggage at check-in",
+    "title": "How to Ask About Your Luggage at Airport Check-in",
+    "category": "500 — English Lesson: Travel English",
+    "idea": "Asking about luggage at check-in",
+    "series": "500 — English Lesson",
+    "clips": [
+      "pixabay:41712",
+      "pixabay:284559",
+      "pixabay:114510",
+      "pixabay:8262",
+      "pixabay:3585",
+      "pixabay:6522",
+      "pixabay:3593",
+      "pixabay:158229"
+    ],
+    "mode": "explain",
+    "hook_style": "'Stop saying X, say this instead'",
+    "grade": "moody_green",
+    "video_id": "RGCzCuPi6L4",
+    "published": "2026-12-16T01:49:51.387473+00:00",
+    "secs": 22.8,
+    "hook": "Stop asking 'Do I take my bag in London?' at check-in.",
+    "words": 69,
+    "style": "cine"
   }
 ]
