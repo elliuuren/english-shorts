@@ -3806,5 +3806,32 @@
     "hook": "Stop asking 'Do I take my bag in London?' at check-in.",
     "words": 69,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-16",
+    "topic": "very salty to briny upgrade",
+    "title": "Say It Better: Very Salty vs Briny",
+    "category": "100 — Say It Better: Format: \"very tired\" → \"exhausted\"",
+    "idea": "very salty → briny",
+    "series": "100 — Say It Better",
+    "clips": [
+      "pixabay:249183",
+      "pixabay:9153",
+      "pixabay:6962",
+      "pixabay:169443",
+      "pixabay:206376",
+      "pixabay:381987",
+      "pixabay:197946",
+      "pixabay:42420"
+    ],
+    "mode": "blink",
+    "hook_style": "a direct question the viewer cannot help answering in their head",
+    "grade": "golden_hour",
+    "video_id": "Zzj7o-5jqHM",
+    "published": "2026-12-16T12:58:25.049224+00:00",
+    "secs": 10.9,
+    "hook": "Is the ocean really just 'very salty'?",
+    "words": 25,
+    "style": "cine"
   }
 ]
