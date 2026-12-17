@@ -3917,5 +3917,30 @@
     "hook": "Stop telling people 'color' is misspelled.",
     "words": 56,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "Describing places simply",
+    "title": "The Easiest Way to Describe a Place You Visited",
+    "category": "500 — Speak English Faster: Describing Things Simply",
+    "idea": "Describing a place you visited",
+    "series": "500 — Speak English Faster",
+    "clips": [
+      "pixabay:222308",
+      "pixabay:47872",
+      "pixabay:165744",
+      "pixabay:203681",
+      "pixabay:66506",
+      "pixabay:171660"
+    ],
+    "mode": "blink",
+    "hook_style": "challenge a belief ('your teacher never told you this about ...')",
+    "grade": "steel_blue",
+    "video_id": "R86uqMdKCBE",
+    "published": "2026-12-17T08:50:53.466519+00:00",
+    "secs": 7.5,
+    "hook": "You do not need fancy words to describe a great trip.",
+    "words": 25,
+    "style": "cine"
   }
 ]
