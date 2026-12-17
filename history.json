@@ -3968,5 +3968,31 @@
     "hook": "You say, I went to the park. And they say, Oh, cool. Conversation dead.",
     "words": 38,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "Bald vs Short hair",
+    "title": "Bald vs Short Hair: Stop Mixing Them Up",
+    "category": "500 — What's the Difference: Clothes & Appearance",
+    "idea": "Bald vs Short hair",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:248156",
+      "pixabay:236232",
+      "pixabay:175219",
+      "pixabay:64767",
+      "pixabay:372467",
+      "pixabay:352766",
+      "pixabay:112957"
+    ],
+    "mode": "swap",
+    "hook_style": "a real situation: 'Your boss says X. What do you reply?'",
+    "grade": "teal_orange",
+    "video_id": "s3GJbfOI5Vs",
+    "published": "2026-12-17T19:34:56.939021+00:00",
+    "secs": 16.8,
+    "hook": "What if your boss is suddenly bald?",
+    "words": 63,
+    "style": "cine"
   }
 ]
