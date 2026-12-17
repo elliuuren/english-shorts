@@ -3942,5 +3942,31 @@
     "hook": "You do not need fancy words to describe a great trip.",
     "words": 25,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "Questions to keep a conversation going",
+    "title": "How to keep a conversation going in English",
+    "category": "500 — English Lesson: Question Formation",
+    "idea": "Questions to keep a conversation going",
+    "series": "500 — English Lesson",
+    "clips": [
+      "pixabay:29312",
+      "pixabay:284557",
+      "pixabay:220758",
+      "pixabay:95103",
+      "pixabay:224696",
+      "pixabay:22354",
+      "pixabay:115430"
+    ],
+    "mode": "sketch",
+    "hook_style": "curiosity gap: tease the answer, then hold it back for a few seconds",
+    "grade": "faded_film",
+    "video_id": "2UxMmYWrqV0",
+    "published": "2026-12-17T17:16:26.352259+00:00",
+    "secs": 11.9,
+    "hook": "You say, I went to the park. And they say, Oh, cool. Conversation dead.",
+    "words": 38,
+    "style": "cine"
   }
 ]
