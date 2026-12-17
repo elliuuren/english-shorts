@@ -3889,5 +3889,33 @@
     "hook": "Stop saying 'drive far' when renting a car.",
     "words": 63,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "Colour UK vs Color US spelling",
+    "title": "Colour or Color? The Spelling Myth",
+    "category": "100 — British vs American: Spelling Differences",
+    "idea": "Colour (UK) vs Color (US)",
+    "series": "100 — British vs American",
+    "clips": [
+      "pixabay:90048",
+      "pixabay:374810",
+      "pixabay:223697",
+      "pixabay:38057",
+      "pixabay:133319",
+      "pixabay:21437",
+      "pixabay:10815",
+      "pixabay:144680",
+      "pixabay:4882"
+    ],
+    "mode": "myth",
+    "hook_style": "'Stop saying X, say this instead'",
+    "grade": "teal_orange",
+    "video_id": "cTo_Kl1e4uo",
+    "published": "2026-12-17T02:59:26.600956+00:00",
+    "secs": 20.1,
+    "hook": "Stop telling people 'color' is misspelled.",
+    "words": 56,
+    "style": "cine"
   }
 ]
