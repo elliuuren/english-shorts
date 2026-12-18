@@ -4053,5 +4053,31 @@
     "hook": "Saying 'reject an offer' makes you sound cold.",
     "words": 70,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "Chip vs Cheap similar sounding words",
+    "title": "Chip or Cheap? Don't mix them up",
+    "category": "500 — What's the Difference: Similar-Sounding Words",
+    "idea": "Chip vs Cheap",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:133897",
+      "pixabay:220155",
+      "pixabay:285663",
+      "pixabay:153821",
+      "pixabay:260395",
+      "pixabay:93273",
+      "pixabay:140897"
+    ],
+    "mode": "quick",
+    "hook_style": "curiosity gap: tease the answer, then hold it back for a few seconds",
+    "grade": "teal_orange",
+    "video_id": "Xd6QwyrkgBo",
+    "published": "2026-12-18T19:14:40.095458+00:00",
+    "secs": 11.5,
+    "hook": "You want a cheap phone. But you ask for a chip phone.",
+    "words": 40,
+    "style": "cine"
   }
 ]
