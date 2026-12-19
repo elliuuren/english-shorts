@@ -4161,5 +4161,34 @@
     "hook": "Stop mixing up talkative and outgoing!",
     "words": 52,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-19",
+    "topic": "Articles in idiomatic expressions",
+    "title": "Which one is correct with articles?",
+    "category": "500 — English Lesson: Articles (a/an/the)",
+    "idea": "Articles in idiomatic expressions",
+    "series": "500 — English Lesson",
+    "clips": [
+      "pixabay:84910",
+      "pixabay:223368",
+      "pixabay:94166",
+      "pixabay:215259",
+      "pixabay:34608",
+      "pixabay:63344",
+      "pixabay:63339",
+      "pixabay:184131",
+      "pixabay:86014",
+      "pixabay:74388"
+    ],
+    "mode": "funny",
+    "hook_style": "quiz: 'Which one is correct?' and a beat before the answer",
+    "grade": "teal_orange",
+    "video_id": "7_0mPpAZN30",
+    "published": "2026-12-19T14:25:08.933941+00:00",
+    "secs": 16.9,
+    "hook": "To lose face or lose the face?",
+    "words": 55,
+    "style": "cine"
   }
 ]
