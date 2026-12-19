@@ -4190,5 +4190,34 @@
     "hook": "To lose face or lose the face?",
     "words": 55,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-19",
+    "topic": "Practise verb versus Practice noun",
+    "title": "Stop mixing up Practise and Practice",
+    "category": "100 — British vs American: Spelling Differences",
+    "idea": "Practise (UK, verb) vs Practice (US, verb and noun)",
+    "series": "100 — British vs American",
+    "clips": [
+      "pixabay:71122",
+      "pixabay:22512",
+      "pixabay:182064",
+      "pixabay:264940",
+      "pixabay:233745",
+      "pixabay:185096",
+      "pixabay:371020",
+      "pixabay:17285",
+      "pixabay:10422",
+      "pixabay:127152"
+    ],
+    "mode": "myth",
+    "hook_style": "'Stop saying X, say this instead'",
+    "grade": "faded_film",
+    "video_id": "V4CP-PL788k",
+    "published": "2026-12-19T18:53:39.861568+00:00",
+    "secs": 25.1,
+    "hook": "Stop letting spellcheck change practise to practice.",
+    "words": 67,
+    "style": "cine"
   }
 ]
