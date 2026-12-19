@@ -4131,5 +4131,35 @@
     "hook": "An old friend asks 'What have you been up to?'.",
     "words": 29,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-19",
+    "topic": "Talkative vs Outgoing difference",
+    "title": "Talkative vs Outgoing: What's the Difference?",
+    "category": "500 — What's the Difference: Personality Traits",
+    "idea": "Talkative vs Outgoing",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:10884",
+      "pixabay:284567",
+      "pixabay:218910",
+      "pixabay:23263",
+      "pixabay:348047",
+      "pixabay:174773",
+      "pixabay:128877",
+      "pixabay:41506",
+      "pixabay:29301",
+      "pixabay:103976",
+      "pixabay:34032"
+    ],
+    "mode": "challenge",
+    "hook_style": "a tiny list teaser ('two words that ...') that you actually deliver on",
+    "grade": "golden_hour",
+    "video_id": "-9WbsAiufek",
+    "published": "2026-12-19T08:55:14.305830+00:00",
+    "secs": 20.4,
+    "hook": "Stop mixing up talkative and outgoing!",
+    "words": 52,
+    "style": "cine"
   }
 ]
