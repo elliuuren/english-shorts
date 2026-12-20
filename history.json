@@ -4302,5 +4302,33 @@
     "hook": "Stop saying, 'I wait you'.",
     "words": 51,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "Receipt vs Invoice difference",
+    "title": "Receipt vs Invoice: Stop mixing them up!",
+    "category": "500 — What's the Difference: Money & Shopping",
+    "idea": "Receipt vs Invoice",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:267627",
+      "pixabay:80872",
+      "pixabay:264488",
+      "pixabay:4948",
+      "pixabay:216411",
+      "pixabay:3134",
+      "pixabay:135898",
+      "pixabay:27444",
+      "pixabay:91744"
+    ],
+    "mode": "funny",
+    "hook_style": "quiz: 'Which one is correct?' and a beat before the answer",
+    "grade": "teal_orange",
+    "video_id": "xlSWC9Cc5PM",
+    "published": "2026-12-20T19:00:51.343687+00:00",
+    "secs": 17.4,
+    "hook": "Which one is correct?",
+    "words": 63,
+    "style": "cine"
   }
 ]
