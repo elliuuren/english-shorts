@@ -4245,5 +4245,35 @@
     "hook": "You use one of these every day, but which?",
     "words": 30,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "Dictation practice for beginners",
+    "title": "Dictation Test: Can You Catch This?",
+    "category": "500 — Speak English Faster: Listening & Speaking Together",
+    "idea": "Dictation practice for beginners",
+    "series": "500 — Speak English Faster",
+    "clips": [
+      "pixabay:300",
+      "pixabay:221212",
+      "pixabay:7102",
+      "pixabay:151868",
+      "pixabay:1900",
+      "pixabay:28544",
+      "pixabay:210305",
+      "pixabay:21723",
+      "pixabay:38917",
+      "pixabay:139798",
+      "pixabay:93268"
+    ],
+    "mode": "challenge",
+    "hook_style": "social stakes: 'this one word makes you sound like a beginner'",
+    "grade": "faded_film",
+    "video_id": "qq5-qHvjFG4",
+    "published": "2026-12-20T07:15:40.015932+00:00",
+    "secs": 19.7,
+    "hook": "Might have or might of? Don't fail this.",
+    "words": 65,
+    "style": "cine"
   }
 ]
