@@ -4219,5 +4219,31 @@
     "hook": "Stop letting spellcheck change practise to practice.",
     "words": 67,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "Everyday vs every day difference",
+    "title": "Everyday or Every Day? (Most People Mix This Up)",
+    "category": "500 — What's the Difference: Time Words",
+    "idea": "Everyday vs Every day",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:134511",
+      "pixabay:133019",
+      "pixabay:84083",
+      "pixabay:41121",
+      "pixabay:107242",
+      "pixabay:54117",
+      "pixabay:23642"
+    ],
+    "mode": "blink",
+    "hook_style": "curiosity gap: tease the answer, then hold it back for a few seconds",
+    "grade": "teal_orange",
+    "video_id": "Ile2oLh6HV8",
+    "published": "2026-12-20T01:37:23.397641+00:00",
+    "secs": 12.4,
+    "hook": "You use one of these every day, but which?",
+    "words": 30,
+    "style": "cine"
   }
 ]
