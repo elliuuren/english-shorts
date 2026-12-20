@@ -4330,5 +4330,34 @@
     "hook": "Which one is correct?",
     "words": 63,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "Describing pictures simply",
+    "title": "Two Words to Describe a Messy Room",
+    "category": "500 — Speak English Faster: Describing Things Simply",
+    "idea": "Quiz: describe this picture",
+    "series": "500 — Speak English Faster",
+    "clips": [
+      "pixabay:12214",
+      "pixabay:213455",
+      "pixabay:186588",
+      "pixabay:133319",
+      "pixabay:1085",
+      "pixabay:44593",
+      "pixabay:38059",
+      "pixabay:21175",
+      "pixabay:65390",
+      "pixabay:2818"
+    ],
+    "mode": "quick",
+    "hook_style": "a tiny list teaser ('two words that ...') that you actually deliver on",
+    "grade": "faded_film",
+    "video_id": "EX7bgaynEGY",
+    "published": "2026-12-20T23:03:03.971425+00:00",
+    "secs": 18.2,
+    "hook": "Stop calling your room messy, say these two words.",
+    "words": 44,
+    "style": "cine"
   }
 ]
