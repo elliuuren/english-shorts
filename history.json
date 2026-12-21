@@ -4359,5 +4359,32 @@
     "hook": "Stop calling your room messy, say these two words.",
     "words": 44,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "Articles with school college university",
+    "title": "Stop Saying The University",
+    "category": "500 — English Lesson: Articles (a/an/the)",
+    "idea": "Articles with school/college/university",
+    "series": "500 — English Lesson",
+    "clips": [
+      "pixabay:251265",
+      "pixabay:284568",
+      "pixabay:34013",
+      "pixabay:31806",
+      "pixabay:1310",
+      "pixabay:846",
+      "pixabay:7328",
+      "pixabay:134254"
+    ],
+    "mode": "sketch",
+    "hook_style": "a bold contrarian line ('you don't need more vocabulary, you need this')",
+    "grade": "teal_orange",
+    "video_id": "tWp2484eDcc",
+    "published": "2026-12-21T09:17:54.212577+00:00",
+    "secs": 16.5,
+    "hook": "Stop saying the university.",
+    "words": 44,
+    "style": "cine"
   }
 ]
