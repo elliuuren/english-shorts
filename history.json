@@ -4386,5 +4386,33 @@
     "hook": "Stop saying the university.",
     "words": 44,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "Exercise vs Workout difference",
+    "title": "Exercise vs Workout: Stop Mixing These Up",
+    "category": "500 — What's the Difference: Health & Body",
+    "idea": "Exercise vs Workout",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:119042",
+      "pixabay:254787",
+      "pixabay:22555",
+      "pixabay:22354",
+      "pixabay:189575",
+      "pixabay:271331",
+      "pixabay:229377",
+      "pixabay:5631",
+      "pixabay:199127"
+    ],
+    "mode": "explain",
+    "hook_style": "'Stop saying X, say this instead'",
+    "grade": "golden_hour",
+    "video_id": "ImeKFqHRsOA",
+    "published": "2026-12-21T09:55:18.873362+00:00",
+    "secs": 28.0,
+    "hook": "You didn't do a workout today.",
+    "words": 77,
+    "style": "cine"
   }
 ]
