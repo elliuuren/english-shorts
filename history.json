@@ -4414,5 +4414,33 @@
     "hook": "You didn't do a workout today.",
     "words": 77,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "very tired to exhausted upgrade",
+    "title": "Stop Saying Very Tired",
+    "category": "100 — Say It Better: Format: \"very tired\" → \"exhausted\"",
+    "idea": "very shy → timid",
+    "series": "100 — Say It Better",
+    "clips": [
+      "pixabay:149180",
+      "pixabay:365737",
+      "pixabay:12380",
+      "pixabay:33194",
+      "pixabay:126803",
+      "pixabay:6847",
+      "pixabay:201998",
+      "pixabay:190873",
+      "pixabay:14815"
+    ],
+    "mode": "swap",
+    "hook_style": "challenge a belief ('your teacher never told you this about ...')",
+    "grade": "faded_film",
+    "video_id": "1DwreUxxndc",
+    "published": "2026-12-21T22:13:46.289764+00:00",
+    "secs": 14.3,
+    "hook": "Stop saying very tired right now.",
+    "words": 41,
+    "style": "cine"
   }
 ]
