@@ -4492,5 +4492,33 @@
     "hook": "Your boss asks for extra work. What do you reply?",
     "words": 48,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "Carry vs Hold difference",
+    "title": "Carry vs Hold: Stop mixing them up",
+    "category": "500 — What's the Difference: Movement & Action Verbs",
+    "idea": "Carry vs Hold",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:356398",
+      "pixabay:150207",
+      "pixabay:83807",
+      "pixabay:141525",
+      "pixabay:4882",
+      "pixabay:21941",
+      "pixabay:235178",
+      "pixabay:95471",
+      "pixabay:210925"
+    ],
+    "mode": "myth",
+    "hook_style": "curiosity gap: tease the answer, then hold it back for a few seconds",
+    "grade": "golden_hour",
+    "video_id": "QW4dzOobHc4",
+    "published": "2026-12-22T17:29:09.052064+00:00",
+    "secs": 18.9,
+    "hook": "Stop using carry and hold interchangeably.",
+    "words": 53,
+    "style": "cine"
   }
 ]
