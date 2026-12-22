@@ -4520,5 +4520,33 @@
     "hook": "Stop using carry and hold interchangeably.",
     "words": 53,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "Asking for a restaurant table",
+    "title": "How to Ask for a Table in English",
+    "category": "500 — English Lesson: Travel English",
+    "idea": "Asking for a table at a restaurant abroad",
+    "series": "500 — English Lesson",
+    "clips": [
+      "pixabay:42396",
+      "pixabay:277097",
+      "pixabay:29312",
+      "pixabay:93269",
+      "pixabay:11657",
+      "pixabay:141317",
+      "pixabay:256273",
+      "pixabay:44570",
+      "pixabay:135143"
+    ],
+    "mode": "funny",
+    "hook_style": "quiz: 'Which one is correct?' and a beat before the answer",
+    "grade": "faded_film",
+    "video_id": "XuXPfaVd7q0",
+    "published": "2026-12-22T20:42:57.407918+00:00",
+    "secs": 18.0,
+    "hook": "Which one is correct at a restaurant abroad?",
+    "words": 54,
+    "style": "cine"
   }
 ]
