@@ -4548,5 +4548,31 @@
     "hook": "Which one is correct at a restaurant abroad?",
     "words": 54,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "Slow down how to speak clearly",
+    "title": "Stop rushing your English words",
+    "category": "500 — Speak English Faster: Pronunciation for Beginners",
+    "idea": "Slow down: how to speak clearly",
+    "series": "500 — Speak English Faster",
+    "clips": [
+      "pixabay:158229",
+      "pixabay:166588",
+      "pixabay:84007",
+      "pixabay:1154",
+      "pixabay:176093",
+      "pixabay:2040",
+      "pixabay:15629"
+    ],
+    "mode": "blink",
+    "hook_style": "a tiny list teaser ('two words that ...') that you actually deliver on",
+    "grade": "moody_green",
+    "video_id": "k-PwVoSLiTw",
+    "published": "2026-12-23T03:05:05.733944+00:00",
+    "secs": 13.4,
+    "hook": "Rushing your English doesn't make you sound fluent. It just makes you hard to understand.",
+    "words": 32,
+    "style": "cine"
   }
 ]
