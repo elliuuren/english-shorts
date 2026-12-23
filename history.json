@@ -4601,5 +4601,33 @@
     "hook": "Are scared and afraid actually identical?",
     "words": 55,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "British vs American Tomato",
+    "title": "Which Tomato Pronunciation Is Correct?",
+    "category": "100 — British vs American: Pronunciation Differences",
+    "idea": "\"Tomato\" — tuh-MAH-toh (UK) vs tuh-MAY-toh (US)",
+    "series": "100 — British vs American",
+    "clips": [
+      "pixabay:364654",
+      "pixabay:168022",
+      "pixabay:90048",
+      "pixabay:152801",
+      "pixabay:12419",
+      "pixabay:63891",
+      "pixabay:22636",
+      "pixabay:180204",
+      "pixabay:126966"
+    ],
+    "mode": "funny",
+    "hook_style": "quiz: 'Which one is correct?' and a beat before the answer",
+    "grade": "faded_film",
+    "video_id": "RPZKr3QOL_E",
+    "published": "2026-12-23T18:28:58.916002+00:00",
+    "secs": 17.4,
+    "hook": "Which one is correct? ... Both of them.",
+    "words": 56,
+    "style": "cine"
   }
 ]
