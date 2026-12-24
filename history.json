@@ -4683,5 +4683,36 @@
     "hook": "Two phrases that sound almost identical.",
     "words": 32,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-24",
+    "topic": "Wardrobe versus closet difference",
+    "title": "Closet or Wardrobe? Most People Get This Wrong",
+    "category": "100 — British vs American: Vocabulary — Everyday Life",
+    "idea": "Wardrobe (UK) vs Closet (US)",
+    "series": "100 — British vs American",
+    "clips": [
+      "pixabay:47213",
+      "pixabay:327388",
+      "pixabay:304019",
+      "pixabay:149552",
+      "pixabay:23263",
+      "pixabay:141280",
+      "pixabay:296958",
+      "pixabay:3967",
+      "pixabay:206150",
+      "pixabay:87814",
+      "pixabay:93273",
+      "pixabay:88576"
+    ],
+    "mode": "myth",
+    "hook_style": "quiz: 'Which one is correct?' and a beat before the answer",
+    "grade": "golden_hour",
+    "video_id": "KMAf_gblZyE",
+    "published": "2026-12-24T11:13:12.993545+00:00",
+    "secs": 23.1,
+    "hook": "You're probably using closet and wardrobe completely wrong.",
+    "words": 68,
+    "style": "cine"
   }
 ]
