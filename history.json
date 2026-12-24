@@ -4657,5 +4657,31 @@
     "hook": "You probably think survive is the best word for a tough week.",
     "words": 57,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-24",
+    "topic": "I'm relaxing vs I'm relaxed",
+    "title": "I'm relaxing vs I'm relaxed: What's the difference?",
+    "category": "500 — What's the Difference: Common Confusions in Speech",
+    "idea": "\"I'm relaxing\" vs \"I'm relaxed\"",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:189813",
+      "pixabay:284559",
+      "pixabay:249590",
+      "pixabay:23642",
+      "pixabay:19609",
+      "pixabay:238505",
+      "pixabay:28385"
+    ],
+    "mode": "blink",
+    "hook_style": "a tiny list teaser ('two words that ...') that you actually deliver on",
+    "grade": "faded_film",
+    "video_id": "uF3FXVo25zI",
+    "published": "2026-12-24T09:10:52.381326+00:00",
+    "secs": 10.2,
+    "hook": "Two phrases that sound almost identical.",
+    "words": 32,
+    "style": "cine"
   }
 ]
