@@ -4745,5 +4745,31 @@
     "hook": "Most learners sound like robots when answering a phone call.",
     "words": 59,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-24",
+    "topic": "Mixing up since and for",
+    "title": "Since versus For Grammar Secret",
+    "category": "500 — English Lesson: Common Grammar Mistakes",
+    "idea": "Mixing up \"since\" and \"for\"",
+    "series": "500 — English Lesson",
+    "clips": [
+      "pixabay:215149",
+      "pixabay:170412",
+      "pixabay:283431",
+      "pixabay:3017",
+      "pixabay:141768",
+      "pixabay:321509",
+      "pixabay:15483"
+    ],
+    "mode": "quick",
+    "hook_style": "curiosity gap: tease the answer, then hold it back for a few seconds",
+    "grade": "faded_film",
+    "video_id": "1N5byVufwaI",
+    "published": "2026-12-24T23:20:53.560622+00:00",
+    "secs": 15.4,
+    "hook": "You are still using since and for incorrectly.",
+    "words": 43,
+    "style": "cine"
   }
 ]
