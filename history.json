@@ -4771,5 +4771,37 @@
     "hook": "You are still using since and for incorrectly.",
     "words": 43,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-25",
+    "topic": "Between vs Among",
+    "title": "Stop confusing between and among",
+    "category": "500 — What's the Difference: Grammar Confusions Made Simple",
+    "idea": "Between vs Among",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:210812",
+      "pixabay:79627",
+      "pixabay:71122",
+      "pixabay:387100",
+      "pixabay:141519",
+      "pixabay:51756",
+      "pixabay:4733",
+      "pixabay:36503",
+      "pixabay:38678",
+      "pixabay:250993",
+      "pixabay:205681",
+      "pixabay:18712",
+      "pixabay:24882"
+    ],
+    "mode": "funny",
+    "hook_style": "a real situation: 'Your boss says X. What do you reply?'",
+    "grade": "golden_hour",
+    "video_id": "5CBBTgJOHlI",
+    "published": "2026-12-25T09:39:21.746461+00:00",
+    "secs": 24.9,
+    "hook": "Is using 'between' for three people actually wrong?",
+    "words": 72,
+    "style": "cine"
   }
 ]
