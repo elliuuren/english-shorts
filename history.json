@@ -4857,5 +4857,31 @@
     "hook": "Stop saying very smart.",
     "words": 52,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-25",
+    "topic": "Fashion vs Style difference",
+    "title": "Fashion versus Style: What is the real difference?",
+    "category": "500 — What's the Difference: Clothes & Appearance",
+    "idea": "Fashion vs Style",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:284518",
+      "pixabay:106139",
+      "pixabay:22555",
+      "pixabay:185096",
+      "pixabay:264522",
+      "pixabay:27230",
+      "pixabay:80724"
+    ],
+    "mode": "explain",
+    "hook_style": "a bold contrarian line ('you don't need more vocabulary, you need this')",
+    "grade": "moody_green",
+    "video_id": "Q6PL37i20RM",
+    "published": "2026-12-25T23:22:17.099550+00:00",
+    "secs": 21.8,
+    "hook": "Are you confusing fashion and style?",
+    "words": 64,
+    "style": "cine"
   }
 ]
