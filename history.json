@@ -4909,5 +4909,34 @@
     "hook": "Stop saying 'I was nervous' in your stories.",
     "words": 47,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-26",
+    "topic": "very fast runner to lightning-fast upgrade",
+    "title": "Upgrade very fast to lightning-fast",
+    "category": "100 — Say It Better: Format: \"very tired\" → \"exhausted\"",
+    "idea": "very fast (runner) → lightning-fast",
+    "series": "100 — Say It Better",
+    "clips": [
+      "pixabay:28690",
+      "pixabay:295526",
+      "pixabay:121878",
+      "pixabay:190164",
+      "pixabay:19044",
+      "pixabay:23353",
+      "pixabay:3697",
+      "pixabay:211721",
+      "pixabay:4938",
+      "pixabay:2802"
+    ],
+    "mode": "challenge",
+    "hook_style": "a direct question the viewer cannot help answering in their head",
+    "grade": "faded_film",
+    "video_id": "0fEo7cla2Yw",
+    "published": "2026-12-26T10:57:41.902131+00:00",
+    "secs": 20.1,
+    "hook": "Are you still describing a fast runner as very fast?",
+    "words": 54,
+    "style": "cine"
   }
 ]
