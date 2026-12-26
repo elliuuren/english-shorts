@@ -4962,5 +4962,34 @@
     "hook": "Trying to ask for a different color in a shop.",
     "words": 20,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-26",
+    "topic": "I'm confusing vs I'm confused",
+    "title": "Are You Confusing or Confused?",
+    "category": "500 — What's the Difference: Common Confusions in Speech",
+    "idea": "\"I'm confusing\" vs \"I'm confused\"",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:271161",
+      "pixabay:204005",
+      "pixabay:1407",
+      "pixabay:127432",
+      "pixabay:34599",
+      "pixabay:285663",
+      "pixabay:375838",
+      "pixabay:34",
+      "pixabay:182082",
+      "pixabay:70860"
+    ],
+    "mode": "funny",
+    "hook_style": "quiz: 'Which one is correct?' and a beat before the answer",
+    "grade": "teal_orange",
+    "video_id": "3okndFeUjiU",
+    "published": "2026-12-26T20:38:25.900794+00:00",
+    "secs": 18.9,
+    "hook": "Stop saying \"I'm confusing\" when you mean \"I'm confused\"!",
+    "words": 55,
+    "style": "cine"
   }
 ]
