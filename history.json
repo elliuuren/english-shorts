@@ -4883,5 +4883,31 @@
     "hook": "Are you confusing fashion and style?",
     "words": 64,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-26",
+    "topic": "Building emotion in stories",
+    "title": "How to make your stories more exciting in English",
+    "category": "500 — English Lesson: Storytelling in English",
+    "idea": "Building emotion into a story",
+    "series": "500 — English Lesson",
+    "clips": [
+      "pixabay:226040",
+      "pixabay:70876",
+      "pixabay:9584",
+      "pixabay:22354",
+      "pixabay:2818",
+      "pixabay:3595",
+      "pixabay:168313"
+    ],
+    "mode": "quick",
+    "hook_style": "challenge a belief ('your teacher never told you this about ...')",
+    "grade": "steel_blue",
+    "video_id": "ERrrxFg204Y",
+    "published": "2026-12-26T09:04:09.621424+00:00",
+    "secs": 15.5,
+    "hook": "Stop saying 'I was nervous' in your stories.",
+    "words": 47,
+    "style": "cine"
   }
 ]
