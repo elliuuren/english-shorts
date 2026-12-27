@@ -5045,5 +5045,30 @@
     "hook": "Why demanding a number sounds like a kidnapping.",
     "words": 46,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-27",
+    "topic": "very tired to exhausted upgrade",
+    "title": "Stop Saying Very Tired",
+    "category": "100 — Say It Better: Format: \"very tired\" → \"exhausted\"",
+    "idea": "very tired → exhausted",
+    "series": "100 — Say It Better",
+    "clips": [
+      "pixabay:364579",
+      "pixabay:186402",
+      "pixabay:199856",
+      "pixabay:160342",
+      "pixabay:91261",
+      "pixabay:69435"
+    ],
+    "mode": "blink",
+    "hook_style": "a bold contrarian line ('you don't need more vocabulary, you need this')",
+    "grade": "golden_hour",
+    "video_id": "-mk2o2AYAto",
+    "published": "2026-12-27T19:16:35.987210+00:00",
+    "secs": 8.4,
+    "hook": "You don't need more vocabulary. You need to stop saying very tired.",
+    "words": 22,
+    "style": "cine"
   }
 ]
