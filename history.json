@@ -4991,5 +4991,31 @@
     "hook": "Stop saying \"I'm confusing\" when you mean \"I'm confused\"!",
     "words": 55,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-27",
+    "topic": "Asking about currency exchange",
+    "title": "Stop saying where is currency exchange",
+    "category": "500 — English Lesson: Travel English",
+    "idea": "Asking about currency exchange",
+    "series": "500 — English Lesson",
+    "clips": [
+      "pixabay:234735",
+      "pixabay:160205",
+      "pixabay:10884",
+      "pixabay:142370",
+      "pixabay:267744",
+      "pixabay:140897",
+      "pixabay:153821"
+    ],
+    "mode": "quick",
+    "hook_style": "a tiny list teaser ('two words that ...') that you actually deliver on",
+    "grade": "moody_green",
+    "video_id": "zthEfYDah7E",
+    "published": "2026-12-27T06:44:03.657326+00:00",
+    "secs": 16.2,
+    "hook": "Two words that make travel English instantly easier.",
+    "words": 47,
+    "style": "cine"
   }
 ]
