@@ -5070,5 +5070,33 @@
     "hook": "You don't need more vocabulary. You need to stop saying very tired.",
     "words": 22,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-28",
+    "topic": "Quiet vs Shy difference",
+    "title": "Quiet vs Shy: Don't Make This Mistake",
+    "category": "500 — What's the Difference: Personality Traits",
+    "idea": "Quiet vs Shy",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:25283",
+      "pixabay:85600",
+      "pixabay:42396",
+      "pixabay:187064",
+      "pixabay:38057",
+      "pixabay:790",
+      "pixabay:143163",
+      "pixabay:13132",
+      "pixabay:15629"
+    ],
+    "mode": "quick",
+    "hook_style": "social stakes: 'this one word makes you sound like a beginner'",
+    "grade": "teal_orange",
+    "video_id": "gRc_If5hn84",
+    "published": "2026-12-28T12:51:35.296045+00:00",
+    "secs": 13.6,
+    "hook": "Calling yourself shy at work can sound insecure.",
+    "words": 42,
+    "style": "cine"
   }
 ]
