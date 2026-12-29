@@ -5153,5 +5153,34 @@
     "hook": "You do not need ten travel words.",
     "words": 54,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-29",
+    "topic": "Flight vs Trip Difference",
+    "title": "Stop Asking 'How Was Your Flight?' for Vacations",
+    "category": "500 — What's the Difference: Places & Travel",
+    "idea": "Flight vs Trip",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:382580",
+      "pixabay:8451",
+      "pixabay:35304",
+      "pixabay:178046",
+      "pixabay:6522",
+      "pixabay:29722",
+      "pixabay:65390",
+      "pixabay:49558",
+      "pixabay:49981",
+      "pixabay:189819"
+    ],
+    "mode": "sketch",
+    "hook_style": "'Stop saying X, say this instead'",
+    "grade": "golden_hour",
+    "video_id": "cKsV7BQ6F1U",
+    "published": "2026-12-29T10:01:11.683037+00:00",
+    "secs": 19.1,
+    "hook": "Stop saying how was your flight for vacations.",
+    "words": 53,
+    "style": "cine"
   }
 ]
