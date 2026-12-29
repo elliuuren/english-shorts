@@ -5211,5 +5211,33 @@
     "hook": "Your boss says, what did you do yesterday. You freeze.",
     "words": 53,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-29",
+    "topic": "Present simple vs present continuous",
+    "title": "Which sentence is actually correct? Quick English quiz",
+    "category": "500 — English Lesson: Tenses Explained Simply",
+    "idea": "Present simple vs present continuous",
+    "series": "500 — English Lesson",
+    "clips": [
+      "pixabay:186588",
+      "pixabay:89094",
+      "pixabay:134252",
+      "pixabay:41121",
+      "pixabay:63344",
+      "pixabay:21549",
+      "pixabay:2819",
+      "pixabay:13392",
+      "pixabay:44576"
+    ],
+    "mode": "challenge",
+    "hook_style": "social stakes: 'this one word makes you sound like a beginner'",
+    "grade": "teal_orange",
+    "video_id": "XXNMPfmdXMA",
+    "published": "2026-12-29T21:28:24.711281+00:00",
+    "secs": 18.1,
+    "hook": "Stop saying I am understanding.",
+    "words": 51,
+    "style": "cine"
   }
 ]
