@@ -5182,5 +5182,34 @@
     "hook": "Stop saying how was your flight for vacations.",
     "words": 53,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-29",
+    "topic": "1-minute talk yesterday upgrade",
+    "title": "Stop saying yesterday in one minute talks",
+    "category": "500 — Speak English Faster: Speaking Drills & Challenges",
+    "idea": "1-minute talk: \"Yesterday\"",
+    "series": "500 — Speak English Faster",
+    "clips": [
+      "pixabay:111101",
+      "pixabay:128663",
+      "pixabay:41646",
+      "pixabay:61621",
+      "pixabay:65562",
+      "pixabay:3186",
+      "pixabay:19685",
+      "pixabay:243910",
+      "pixabay:4882",
+      "pixabay:311338"
+    ],
+    "mode": "swap",
+    "hook_style": "a real situation: 'Your boss says X. What do you reply?'",
+    "grade": "faded_film",
+    "video_id": "IzoIerIhNhA",
+    "published": "2026-12-29T14:12:33.936883+00:00",
+    "secs": 18.2,
+    "hook": "Your boss says, what did you do yesterday. You freeze.",
+    "words": 53,
+    "style": "cine"
   }
 ]
