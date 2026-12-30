@@ -5295,5 +5295,31 @@
     "hook": "You bought a cheap phone. Not a chip phone.",
     "words": 49,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-30",
+    "topic": "Speak for sixty seconds without filler words",
+    "title": "Speak for Sixty Seconds Without Um",
+    "category": "500 — Speak English Faster: Speaking Drills & Challenges",
+    "idea": "Speak for 60 seconds without \"um\"",
+    "series": "500 — Speak English Faster",
+    "clips": [
+      "pixabay:277139",
+      "pixabay:270940",
+      "pixabay:132793",
+      "pixabay:223839",
+      "pixabay:71122",
+      "pixabay:207755",
+      "pixabay:176303"
+    ],
+    "mode": "blink",
+    "hook_style": "a tiny list teaser ('two words that ...') that you actually deliver on",
+    "grade": "faded_film",
+    "video_id": "wwry1syFY74",
+    "published": "2026-12-30T18:25:10.520897+00:00",
+    "secs": 15.8,
+    "hook": "Try speaking for sixty seconds without saying um or ah. Your brain panics. Your mouth freezes. But silence is totally fine.",
+    "words": 38,
+    "style": "cine"
   }
 ]
