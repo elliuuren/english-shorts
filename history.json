@@ -5239,5 +5239,34 @@
     "hook": "Stop saying I am understanding.",
     "words": 51,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-30",
+    "topic": "very proud to thrilled upgrade",
+    "title": "Stop Saying Very Proud",
+    "category": "100 — Say It Better: Format: \"very tired\" → \"exhausted\"",
+    "idea": "very proud → thrilled",
+    "series": "100 — Say It Better",
+    "clips": [
+      "pixabay:386675",
+      "pixabay:250624",
+      "pixabay:165496",
+      "pixabay:88738",
+      "pixabay:154222",
+      "pixabay:130139",
+      "pixabay:10948",
+      "pixabay:390779",
+      "pixabay:117136",
+      "pixabay:110862"
+    ],
+    "mode": "funny",
+    "hook_style": "'Stop saying X, say this instead'",
+    "grade": "faded_film",
+    "video_id": "QkTfCq0QbaQ",
+    "published": "2026-12-30T02:24:23.999970+00:00",
+    "secs": 16.4,
+    "hook": "Stop saying very proud. You sound like a Victorian ghost.",
+    "words": 52,
+    "style": "cine"
   }
 ]
