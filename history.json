@@ -5268,5 +5268,32 @@
     "hook": "Stop saying very proud. You sound like a Victorian ghost.",
     "words": 52,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-30",
+    "topic": "Cheap vs Chip meaning difference",
+    "title": "Cheap vs Chip: Stop mixing up these two words",
+    "category": "500 — What's the Difference: Similar-Sounding Words",
+    "idea": "Cheap vs Chip",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:234450",
+      "pixabay:117843",
+      "pixabay:213423",
+      "pixabay:70796",
+      "pixabay:131551",
+      "pixabay:79561",
+      "pixabay:30709",
+      "pixabay:7649"
+    ],
+    "mode": "swap",
+    "hook_style": "curiosity gap: tease the answer, then hold it back for a few seconds",
+    "grade": "teal_orange",
+    "video_id": "KQ9qsqUIu1s",
+    "published": "2026-12-30T09:58:39.007534+00:00",
+    "secs": 17.1,
+    "hook": "You bought a cheap phone. Not a chip phone.",
+    "words": 49,
+    "style": "cine"
   }
 ]
