@@ -5321,5 +5321,34 @@
     "hook": "Try speaking for sixty seconds without saying um or ah. Your brain panics. Your mouth freezes. But silence is totally fine.",
     "words": 38,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-30",
+    "topic": "Semi-detached house vs Duplex UK US",
+    "title": "Semi-detached house vs duplex: What's the difference?",
+    "category": "100 — British vs American: Vocabulary — Home & Buildings",
+    "idea": "Semi-detached house (UK) vs Duplex (US, roughly)",
+    "series": "100 — British vs American",
+    "clips": [
+      "pixabay:169249",
+      "pixabay:16139",
+      "pixabay:15351",
+      "pixabay:143755",
+      "pixabay:187422",
+      "pixabay:216470",
+      "pixabay:215260",
+      "pixabay:29780",
+      "pixabay:107138",
+      "pixabay:371020"
+    ],
+    "mode": "swap",
+    "hook_style": "a real situation: 'Your boss says X. What do you reply?'",
+    "grade": "golden_hour",
+    "video_id": "BptovuODpLo",
+    "published": "2026-12-30T21:02:04.294328+00:00",
+    "secs": 23.5,
+    "hook": "Your boss bought a duplex. Wrong.",
+    "words": 55,
+    "style": "cine"
   }
 ]
