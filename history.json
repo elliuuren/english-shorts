@@ -5406,5 +5406,32 @@
     "hook": "You are calling yourself a monster right now.",
     "words": 63,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-31",
+    "topic": "buy vs get daily purchases",
+    "title": "Sound More Natural When Ordering",
+    "category": "500 — Speak English Faster: Common Verbs Every Beginner Needs",
+    "idea": "\"Buy\" — daily use sentences",
+    "series": "500 — Speak English Faster",
+    "clips": [
+      "pixabay:284404",
+      "pixabay:84881",
+      "pixabay:201671",
+      "pixabay:88576",
+      "pixabay:22354",
+      "pixabay:24882",
+      "pixabay:133319",
+      "pixabay:224696"
+    ],
+    "mode": "quick",
+    "hook_style": "'Stop saying X, say this instead'",
+    "grade": "steel_blue",
+    "video_id": "TbMW0SdxFso",
+    "published": "2026-12-31T21:13:25.834926+00:00",
+    "secs": 16.0,
+    "hook": "Stop saying 'I want to buy a coffee'.",
+    "words": 49,
+    "style": "cine"
   }
 ]
