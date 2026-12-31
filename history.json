@@ -5379,5 +5379,32 @@
     "hook": "Stop saying very hard for marathons.",
     "words": 45,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-31",
+    "topic": "terrifying vs terrified difference",
+    "title": "Are You Terrifying or Terrified?",
+    "category": "500 — What's the Difference: Common Confusions in Speech",
+    "idea": "\"It's terrifying\" vs \"I'm terrified\"",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:264488",
+      "pixabay:219843",
+      "pixabay:228847",
+      "pixabay:12127",
+      "pixabay:27230",
+      "pixabay:23263",
+      "pixabay:4947",
+      "pixabay:106026"
+    ],
+    "mode": "myth",
+    "hook_style": "curiosity gap: tease the answer, then hold it back for a few seconds",
+    "grade": "teal_orange",
+    "video_id": "5HGGhCCF04c",
+    "published": "2026-12-31T09:47:23.726245+00:00",
+    "secs": 21.3,
+    "hook": "You are calling yourself a monster right now.",
+    "words": 63,
+    "style": "cine"
   }
 ]
