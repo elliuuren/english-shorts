@@ -5433,5 +5433,29 @@
     "hook": "Stop saying 'I want to buy a coffee'.",
     "words": 49,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-31",
+    "topic": "Schwa sound explained simply",
+    "title": "Your teacher never told you this secret English sound",
+    "category": "500 — English Lesson: Pronunciation Tips",
+    "idea": "Schwa sound explained simply",
+    "series": "500 — English Lesson",
+    "clips": [
+      "pixabay:272512",
+      "pixabay:174762",
+      "pixabay:94005",
+      "pixabay:107242",
+      "pixabay:44575"
+    ],
+    "mode": "blink",
+    "hook_style": "challenge a belief ('your teacher never told you this about ...')",
+    "grade": "moody_green",
+    "video_id": "KwoZF7phcRg",
+    "published": "2026-12-31T22:21:11.984351+00:00",
+    "secs": 10.9,
+    "hook": "Your teacher never told you about the hidden lazy vowel in English.",
+    "words": 26,
+    "style": "cine"
   }
 ]
