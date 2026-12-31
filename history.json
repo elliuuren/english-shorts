@@ -5350,5 +5350,34 @@
     "hook": "Your boss bought a duplex. Wrong.",
     "words": 55,
     "style": "cine"
+  },
+  {
+    "date": "2026-12-31",
+    "topic": "very hard to grueling upgrade",
+    "title": "Stop saying very hard",
+    "category": "100 — Say It Better: Format: \"very tired\" → \"exhausted\"",
+    "idea": "very hard → grueling",
+    "series": "100 — Say It Better",
+    "clips": [
+      "pixabay:269635",
+      "pixabay:1154",
+      "pixabay:34013",
+      "pixabay:79627",
+      "pixabay:53358",
+      "pixabay:134510",
+      "pixabay:200129",
+      "pixabay:30850",
+      "pixabay:19044",
+      "pixabay:188595"
+    ],
+    "mode": "funny",
+    "hook_style": "a direct question the viewer cannot help answering in their head",
+    "grade": "faded_film",
+    "video_id": "NZnLlb7ylEw",
+    "published": "2026-12-31T07:40:45.031056+00:00",
+    "secs": 15.3,
+    "hook": "Stop saying very hard for marathons.",
+    "words": 45,
+    "style": "cine"
   }
 ]
