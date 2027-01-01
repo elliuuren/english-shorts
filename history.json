@@ -5457,5 +5457,33 @@
     "hook": "Your teacher never told you about the hidden lazy vowel in English.",
     "words": 26,
     "style": "cine"
+  },
+  {
+    "date": "2027-01-01",
+    "topic": "Suitcase vs Bag difference",
+    "title": "Suitcase vs Bag: Stop mixing them up!",
+    "category": "500 — What's the Difference: Places & Travel",
+    "idea": "Suitcase vs Bag",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:47213",
+      "pixabay:36786",
+      "pixabay:126990",
+      "pixabay:138536",
+      "pixabay:47339",
+      "pixabay:112957",
+      "pixabay:90984",
+      "pixabay:15483",
+      "pixabay:28446"
+    ],
+    "mode": "explain",
+    "hook_style": "a direct question the viewer cannot help answering in their head",
+    "grade": "golden_hour",
+    "video_id": "H7yZj2isbFA",
+    "published": "2027-01-01T10:13:46.071209+00:00",
+    "secs": 25.1,
+    "hook": "Is your luggage a suitcase or a bag?",
+    "words": 66,
+    "style": "cine"
   }
 ]
