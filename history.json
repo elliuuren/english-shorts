@@ -5485,5 +5485,33 @@
     "hook": "Is your luggage a suitcase or a bag?",
     "words": 66,
     "style": "cine"
+  },
+  {
+    "date": "2027-01-01",
+    "topic": "Fixing I am agree mistake",
+    "title": "Stop Saying 'I Am Agree' in English!",
+    "category": "500 — Speak English Faster: Common Mistakes Beginners Make",
+    "idea": "\"I am agree\" — fix it",
+    "series": "500 — Speak English Faster",
+    "clips": [
+      "pixabay:23955",
+      "pixabay:241923",
+      "pixabay:190331",
+      "pixabay:185092",
+      "pixabay:348047",
+      "pixabay:173330",
+      "pixabay:7123",
+      "pixabay:140897",
+      "pixabay:153484"
+    ],
+    "mode": "funny",
+    "hook_style": "a bold contrarian line ('you don't need more vocabulary, you need this')",
+    "grade": "faded_film",
+    "video_id": "L00jaLgGubA",
+    "published": "2027-01-01T12:09:25.592586+00:00",
+    "secs": 19.1,
+    "hook": "Why saying 'I am agree' ruins your English.",
+    "words": 51,
+    "style": "cine"
   }
 ]
