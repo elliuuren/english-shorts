@@ -5513,5 +5513,32 @@
     "hook": "Why saying 'I am agree' ruins your English.",
     "words": 51,
     "style": "cine"
+  },
+  {
+    "date": "2027-01-01",
+    "topic": "Petrol vs gas car fuel",
+    "title": "Petrol or Gas? Which One Is Actually Correct?",
+    "category": "100 — British vs American: Vocabulary — Transport",
+    "idea": "Fill up with petrol (UK) vs Fill up with gas (US)",
+    "series": "100 — British vs American",
+    "clips": [
+      "pixabay:138351",
+      "pixabay:253486",
+      "pixabay:8756",
+      "pixabay:228",
+      "pixabay:3639",
+      "pixabay:384484",
+      "pixabay:172612",
+      "pixabay:266990"
+    ],
+    "mode": "sketch",
+    "hook_style": "quiz: 'Which one is correct?' and a beat before the answer",
+    "grade": "teal_orange",
+    "video_id": "6kEbWMY6Sc4",
+    "published": "2027-01-01T21:29:44.961703+00:00",
+    "secs": 16.3,
+    "hook": "Never ask to fill up with gas in London.",
+    "words": 50,
+    "style": "cine"
   }
 ]
