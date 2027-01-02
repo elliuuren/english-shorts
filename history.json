@@ -5647,5 +5647,33 @@
     "hook": "Saying 'I am annoying' actually insults yourself.",
     "words": 50,
     "style": "cine"
+  },
+  {
+    "date": "2027-01-02",
+    "topic": "Dummy vs Pacifier UK US",
+    "title": "Why British Babies Use a Dummy",
+    "category": "100 — British vs American: Vocabulary — Everyday Life",
+    "idea": "Dummy (UK, baby item) vs Pacifier (US)",
+    "series": "100 — British vs American",
+    "clips": [
+      "pixabay:82981",
+      "pixabay:209004",
+      "pixabay:12380",
+      "pixabay:4948",
+      "pixabay:63966",
+      "pixabay:147987",
+      "pixabay:31956",
+      "pixabay:211121",
+      "pixabay:214967"
+    ],
+    "mode": "myth",
+    "hook_style": "a real situation: 'Your boss says X. What do you reply?'",
+    "grade": "golden_hour",
+    "video_id": "b2tyhd20O_Y",
+    "published": "2027-01-02T21:26:55.056942+00:00",
+    "secs": 22.7,
+    "hook": "Don't panic if a British person asks for a dummy.",
+    "words": 62,
+    "style": "cine"
   }
 ]
