@@ -5540,5 +5540,30 @@
     "hook": "Never ask to fill up with gas in London.",
     "words": 50,
     "style": "cine"
+  },
+  {
+    "date": "2027-01-02",
+    "topic": "Chill vs Relaxed difference",
+    "title": "Chill versus Relaxed: Are they the same?",
+    "category": "500 — What's the Difference: Slang & Casual English",
+    "idea": "Chill vs Relaxed",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:16011",
+      "pixabay:204095",
+      "pixabay:189189",
+      "pixabay:46989",
+      "pixabay:84916",
+      "pixabay:219031"
+    ],
+    "mode": "blink",
+    "hook_style": "a tiny list teaser ('two words that ...') that you actually deliver on",
+    "grade": "golden_hour",
+    "video_id": "AkEvpGza6mo",
+    "published": "2027-01-02T01:47:13.939537+00:00",
+    "secs": 8.5,
+    "hook": "Both mean calm, but chill is a vibe while relaxed is a state.",
+    "words": 26,
+    "style": "cine"
   }
 ]
