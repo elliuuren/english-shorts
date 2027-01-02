@@ -5620,5 +5620,32 @@
     "hook": "Saying 'I might mess up' is destroying your fluency.",
     "words": 62,
     "style": "cine"
+  },
+  {
+    "date": "2027-01-02",
+    "topic": "Annoying vs Annoyed difference",
+    "title": "Stop Saying You're Annoying",
+    "category": "500 — What's the Difference: Common Confusions in Speech",
+    "idea": "\"I'm annoying\" vs \"I'm annoyed\"",
+    "series": "500 — What's the Difference",
+    "clips": [
+      "pixabay:129904",
+      "pixabay:289855",
+      "pixabay:356398",
+      "pixabay:54117",
+      "pixabay:90877",
+      "pixabay:15629",
+      "pixabay:31673",
+      "pixabay:3134"
+    ],
+    "mode": "sketch",
+    "hook_style": "a bold contrarian line ('you don't need more vocabulary, you need this')",
+    "grade": "faded_film",
+    "video_id": "RzTZTvUP_4A",
+    "published": "2027-01-02T19:45:57.160770+00:00",
+    "secs": 19.3,
+    "hook": "Saying 'I am annoying' actually insults yourself.",
+    "words": 50,
+    "style": "cine"
   }
 ]
